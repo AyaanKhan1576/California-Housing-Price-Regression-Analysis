@@ -1,10 +1,5 @@
 # California Housing Price Regression Analysis
 
-**Course:** Deep Learning for Perception  
-**Section:** CS-A  
-**Student:** Ayaan Khan  
-**Roll Number:** 22i-0832
-
 ## Overview
 
 This assignment is an end-to-end regression analysis of the California Housing dataset from scikit-learn. The notebook explores the data, compares multiple regression approaches, tests feature engineering, evaluates scaling strategies, and validates the final conclusions with 5-fold cross-validation.
